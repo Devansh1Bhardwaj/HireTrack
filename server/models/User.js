@@ -12,6 +12,8 @@ const userSchema = new mongoose.Schema(
     },
     // Stored as a bcrypt hash, never as plain text
     password: { type: String, required: true, minlength: 6 },
+    resetPasswordToken: { type: String },
+    resetPasswordExpire: { type: Date },
   },
   { timestamps: true }
 );

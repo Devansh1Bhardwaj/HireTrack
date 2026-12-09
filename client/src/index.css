@@ -245,3 +245,11 @@ textarea { resize: vertical; }
   .span-2 { grid-column: auto; }
   .page-head.row { flex-direction: column; }
 }
+
+.notice {
+  background: #e8f5ee;
+  border: 1px solid #b4dcc6;
+  color: #1d6b47;
+  padding: 10px 14px;
+  border-radius: 6px;
+}
