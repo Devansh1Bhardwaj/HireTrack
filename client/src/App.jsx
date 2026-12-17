@@ -20,7 +20,8 @@ export default function App() {
           <Route path="/forgot-password" element={<ForgotPassword />} />
           <Route path="/reset-password/:token" element={<ResetPassword />} />
 
-          {/* Private pages: ProtectedRoute redirects to /login if not signed in */}
+
+          {/* Private pages */} 
           <Route element={<ProtectedRoute />}>
             <Route path="/" element={<Dashboard />} />
             <Route path="/applications" element={<Applications />} />

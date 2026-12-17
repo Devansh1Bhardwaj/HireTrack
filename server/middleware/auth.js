@@ -1,9 +1,6 @@
 const jwt = require("jsonwebtoken");
 const User = require("../models/User");
 
-// Put this before any route that must be private.
-// It reads the token from the "Authorization: Bearer <token>" header,
-// finds the user, and attaches them to req.user.
 const protect = async (req, res, next) => {
   const header = req.headers.authorization;
 
