@@ -31,7 +31,6 @@ const clean = (body) => {
 
 const escapeRegex = (text) => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
-// GET /api/applications?status=Interview&search=google
 router.get("/", async (req, res) => {
   try {
     const filter = { user: req.user._id }; // only MY applications
@@ -50,7 +49,7 @@ router.get("/", async (req, res) => {
   }
 });
 
-// POST /api/applications
+
 router.post("/", async (req, res) => {
   try {
     const application = await Application.create({
@@ -63,7 +62,6 @@ router.post("/", async (req, res) => {
   }
 });
 
-// PUT /api/applications/:id
 router.put("/:id", async (req, res) => {
   try {
     const application = await Application.findOneAndUpdate(
@@ -80,7 +78,6 @@ router.put("/:id", async (req, res) => {
   }
 });
 
-// DELETE /api/applications/:id
 router.delete("/:id", async (req, res) => {
   try {
     const application = await Application.findOneAndDelete({
